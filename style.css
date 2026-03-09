@@ -1,0 +1,76 @@
+body {
+    /* O primeiro valor é a cor da esquerda, o segundo é a da direita */
+    background: linear-gradient(135deg, #6e8efb, #a777e3); 
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 450px;
+}
+
+h1 { color: #4a4a4a; text-align: center; }
+
+.formulario {
+    max-width: 500px; /* Limita a largura do formulário */
+    margin: 0 auto;   /* Centraliza na tela */
+    background: #f4f4f9;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+input, select, button {
+    width: 100%;      /* Faz os itens ocuparem a largura do formulário */
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.detalhes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+button#btn-salvar {
+    background-color: #6c5ce7;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button#btn-salvar:hover { background-color: #a29bfe; }
+
+ul { list-style: none; padding: 0; margin-top: 25px; }
+
+li {
+    background: #f9f9f9;
+    margin-bottom: 10px;
+    padding: 15px;
+    border-radius: 10px;
+    border-left: 5px solid #6c5ce7;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.info-texto { display: flex; flex-direction: column; }
+.info-texto strong { font-size: 18px; color: #2d3436; }
+.info-texto small { color: #636e72; margin-top: 4px; }
+
+.botoes { display: flex; gap: 5px; }
+.btn-del { background: #ff7675; color: white; border: none; padding: 8px; border-radius: 5px; cursor: pointer; }
+.btn-edit { background: #fdcb6e; color: white; border: none; padding: 8px; border-radius: 5px; cursor: pointer; }
