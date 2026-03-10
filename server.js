@@ -60,9 +60,8 @@ app.delete('/tarefas/:id', async (req, res) => {
     }
 });
 
-// 6. LIGAR O MOTOR (O servidor começa a ouvir)
-const PORTA = 3000;
-app.listen(PORTA, () => {
-    console.log(`🚀 Servidor voando na porta ${PORTA}!`);
-    console.log(`Link local: http://localhost:${PORTA}`);
+// Antes era: app.listen(3000, ...)
+const PORT = process.env.PORT || 3000;
+app.listen(PORT, () => {
+    console.log(`🚀 Servidor rodando na porta ${PORT}`);
 });
