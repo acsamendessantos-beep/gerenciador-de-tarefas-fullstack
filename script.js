@@ -1,4 +1,8 @@
-const API_URL = "http://localhost:3000/tarefas";
+// Antes:
+// const API_URL = "http://localhost:3000/tarefas";
+
+// Agora (use o seu link do Render):
+const API_URL = "https://gerenciador-de-tarefas-fullstack.onrender.com/tarefas";
 
 // 1. Carregar as tarefas do Banco de Dados ao abrir a página
 window.onload = carregarTarefas;
